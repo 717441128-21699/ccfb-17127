@@ -1,0 +1,22 @@
+{
+  "name": "winter-fishing-multicam-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "多机位冬捕素材声音自动对齐与剪辑导出（WebCodecs + Web Audio + TypeScript）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && tsc -p tsconfig.test.json && vite build",
+    "preview": "vite preview",
+    "test": "node --test --import ./test/register.js \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "mp4box": "^0.5.2",
+    "webm-muxer": "^5.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
