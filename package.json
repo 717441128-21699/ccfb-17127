@@ -1,0 +1,29 @@
+{
+  "name": "winter-fishing-multicam-align",
+  "version": "1.0.0",
+  "private": true,
+  "description": "北方湖区冬捕节多机位手机素材声音自动对齐与宣传片剪辑工作台 (WebCodecs + Web Audio + TypeScript)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "synth": "tsx scripts/synth-dataset.ts",
+    "synth:wav": "tsx scripts/synth-dataset.ts --no-mp4",
+    "verify": "tsx scripts/verify-alignment.ts",
+    "smoke": "node scripts/browser-smoke.mjs",
+    "all": "npm run synth && npm run verify"
+  },
+  "dependencies": {
+    "mp4-muxer": "^5.2.1",
+    "mp4box": "^0.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "playwright-core": "^1.65.2",
+    "tsx": "^4.20.3",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.0"
+  }
+}
